@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="assets/cyber-banner.svg" alt="Nada Abdulaziz — Cybersecurity" width="100%" />
@@ -24,7 +25,7 @@ I love turning what I learn into practical projects and exploring the intersecti
 
 > **“I’m not just learning technology — I’m learning how to protect it.”**
 
-### `02 / MY CYBER UNIVERSE`
+### `02 / CYBERSECURITY INTERESTS`
 
 <div align="center">
 
@@ -32,26 +33,27 @@ I love turning what I learn into practical projects and exploring the intersecti
 <img src="https://img.shields.io/badge/Digital%20Forensics-171327?style=for-the-badge&logo=securityscorecard&logoColor=6CF2B8" />
 <img src="https://img.shields.io/badge/Cloud%20Security-171327?style=for-the-badge&logo=amazonaws&logoColor=BB9AFF" />
 <img src="https://img.shields.io/badge/Python-171327?style=for-the-badge&logo=python&logoColor=6CF2B8" />
-<img src="https://img.shields.io/badge/Web%20Development-171327?style=for-the-badge&logo=html5&logoColor=BB9AFF" />
 
 </div>
 
-### `03 / TECH TOOLKIT`
+### `03 / MY LEARNING TOOLKIT`
+
+Technologies and tools I've explored through coursework and hands-on projects.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,linux,windows,git,github,vscode,aws&theme=dark" alt="Python, HTML, CSS, JavaScript, Linux, Windows, Git, GitHub, VS Code and AWS" />
+<img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode&theme=dark" alt="Python, HTML, CSS, Git, GitHub and VS Code" />
 
 </div>
 
-### `04 / WHAT I'M BUILDING`
+### `04 / PROJECTS & EXPLORATIONS`
 
-| Project | What it explores |
-| :--- | :--- |
-| **RiskNet** | Cybersecurity risk analysis, actionable recommendations and business impact for SMEs |
-| **HAB-GUARD** | Cyber-trusted early warning for desalination plants using satellite-derived indicators |
+| Project | Description | Status |
+| :--- | :--- | :--- |
+| **RiskNet** | Cybersecurity risk analysis and decision support for SMEs | 🚧 In Progress |
+| **HAB-GUARD** | Satellite-based early warning for harmful algal blooms with cybersecurity verification | Prototype |
 
-<sub>Academic and prototype work — explore my repositories as they become available.</sub>
+<sub>Academic projects reflecting my learning, experimentation, and ongoing development.</sub>
 
 ### `05 / GITHUB SIGNALS`
 
@@ -80,7 +82,5 @@ My goal is to keep asking better questions, tackling meaningful challenges, and 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=2800&pause=1000&color=67F0B8&center=true&vCenter=true&width=650&height=55&lines=Keep+Learning+%E2%80%A2+Keep+Building+%E2%80%A2+Stay+Secure;Thanks+for+visiting+my+digital+space!" alt="Closing message" />
 
 **[Explore my GitHub](https://github.com/nada-abdulaziz)**
-
-
 
 </div>
